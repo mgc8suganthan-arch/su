@@ -1,0 +1,6 @@
+{
+  "name": "FindWise",
+  "description": "AI personal shopping assistant for comparing Indian store prices, match scores, and wishlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
